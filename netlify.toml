@@ -2,7 +2,7 @@
 
 [build]
   # Comando para construir el proyecto
-  command = "npm run build"
+  command = "npm install --legacy-peer-deps && npm run build"
   
   # Directorio que contiene los archivos construidos
   publish = "dist"
@@ -10,6 +10,7 @@
 # Configuración de Node.js
 [build.environment]
   NODE_VERSION = "18"
+  NPM_FLAGS = "--legacy-peer-deps"
 
 # Redirecciones para SPA (Single Page Application)
 [[redirects]]
